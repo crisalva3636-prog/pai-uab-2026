@@ -116,7 +116,7 @@ if (notaAC >= 5) {
 // Exercici 3.5
 // Hem organitzat un concurs a Twitter que consisteix en fer relats curs (màxim 280 caràcters) amb el màxim número de paraules de 5 caràcters. Per poder donar el premi, el que volem fer és classificar tots  els tuits segons el nombre de paraules de 5 caràcters que tenen i, per tant, necessitem una funció que, donada una frase, ens retorni el número de paraules de 5 caràcters que té.
 // Per fer aquesta funció haurem de tenir en compte que:   
-// Totes les frases acaben en un punt (.) y totes comencen sempre per una paraula.
+// Totes les frases acaben en un punt (.) y totes comencen sempre per una paraula.    
 // Una paraula acaba quan apareix una coma (,) o un espai en blanc. 
 // Dividim la frase en paraules utilitzant espais i comes com a separadors    
 // Les frases només poden tenir lletres, comes, espais en blanc y el punt final. No tindrem en compte que pugui aparèixer cap altre caràcter. 
