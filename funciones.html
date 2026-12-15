@@ -1,12 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Exercicis de funcions (19 i 20)</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        button { margin: 4px; padding: 6px 12px; cursor: pointer; }
+        #sortida { background: #f4f4f4; border: 1px solid #ccc; padding: 10px; min-height: 80px; white-space: pre-wrap; }
+    </style>
     <script src="funciones.js"></script>
 </head>
 <body>
-    
+    <h1>Exercicis de funcions (19 i 20)</h1>
+    <p>Clica un botó per executar l'exercici. El resultat surt a la consola (F12) i també aquí sota.</p>
+    <h2>Funcions</h2>
+    <p>
+        <button onclick="exercici19_1()">19.1</button>
+        <button onclick="exercici19_2()">19.2</button>
+        <button onclick="exercici19_3()">19.3</button>
+        <button onclick="exercici19_4()">19.4</button>
+        <button onclick="exercici19_5()">19.5</button>
+        <button onclick="exercici19_6()">19.6</button>
+        <button onclick="exercici19_7()">19.7</button>
+        <button onclick="exercici19_8()">19.8</button>
+        <button onclick="exercici19_9()">19.9</button>
+        <button onclick="exercici19_10()">19.10</button>
+        <button onclick="exercici19_11()">19.11</button>
+        <button onclick="exercici19_12()">19.12</button>
+        <button onclick="exercici19_13()">19.13</button>
+        <button onclick="exercici19_14()">19.14</button>
+        <button onclick="exercici19_15()">19.15</button>
+        <button onclick="exercici19_16()">19.16</button>
+        <button onclick="exercici19_17()">19.17</button>
+        <button onclick="exercici19_18()">19.18</button>
+        <button onclick="exercici19_19()">19.19</button>
+        <button onclick="exercici19_20()">19.20</button>
+        <button onclick="exercici19_21()">19.21</button>
+        <button onclick="exercici19_22()">19.22</button>
+    </p>
+    <h2>Paràmetres</h2>
+    <p>
+        <button onclick="exercici20_1()">20.1</button>
+        <button onclick="exercici20_2()">20.2</button>
+        <button onclick="exercici20_3()">20.3</button>
+        <button onclick="exercici20_4()">20.4</button>
+    </p>
+
+    <h2>Sortida</h2>
+    <button onclick="document.getElementById('sortida').textContent = ''">Esborrar</button>
+    <div id="sortida"></div>
+
+    <script>
+        const logOriginal = console.log;
+        console.log = function (...args) {
+            logOriginal(...args);
+            const text = args.map(a => typeof a === "object" ? JSON.stringify(a) : a).join(" ");
+            document.getElementById("sortida").textContent += text + "\n";
+        };
+    </script>
 </body>
 </html>

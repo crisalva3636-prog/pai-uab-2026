@@ -1,13 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    script src="ejercicios_funciones.js"></script>
+    <title>Exercicis de funcions (3)</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        button { margin: 4px; padding: 6px 12px; cursor: pointer; }
+        #sortida { background: #f4f4f4; border: 1px solid #ccc; padding: 10px; min-height: 80px; white-space: pre-wrap; }
+    </style>
+    <script src="ejercicios_funciones.js"></script>
 </head>
 <body>
-     
-</body>//
+    <h1>Exercicis de funcions (3)</h1>
+    <p>Clica un botó per executar l'exercici. El resultat surt a la consola (F12) i també aquí sota.</p>
+    <h2>Exercicis</h2>
+    <p>
+        <button onclick="exercici3_1()">3.1</button>
+        <button onclick="exercici3_2()">3.2</button>
+        <button onclick="exercici3_3()">3.3</button>
+        <button onclick="exercici3_4()">3.4</button>
+        <button onclick="exercici3_5()">3.5</button>
+        <button onclick="exercici3_6()">3.6</button>
+        <button onclick="exercici3_7()">3.7</button>
+    </p>
 
+    <h2>Sortida</h2>
+    <button onclick="document.getElementById('sortida').textContent = ''">Esborrar</button>
+    <div id="sortida"></div>
+
+    <script>
+        const logOriginal = console.log;
+        console.log = function (...args) {
+            logOriginal(...args);
+            const text = args.map(a => typeof a === "object" ? JSON.stringify(a) : a).join(" ");
+            document.getElementById("sortida").textContent += text + "\n";
+        };
+    </script>
+</body>
 </html>

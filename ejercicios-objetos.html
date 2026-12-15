@@ -1,18 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    script src="ejercicios-objetos.js"></script>
+    <title>Exercicis d'objectes</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        button { margin: 4px; padding: 6px 12px; cursor: pointer; }
+        #sortida { background: #f4f4f4; border: 1px solid #ccc; padding: 10px; min-height: 80px; white-space: pre-wrap; }
+    </style>
+    <script src="ejercicios-objetos.js"></script>
 </head>
 <body>
- 21.1.- Fes un programa que faci el següent:
+    <h1>Exercicis d'objectes</h1>
+    <p>Clica un botó per executar l'exercici. El resultat surt a la consola (F12) i també aquí sota.</p>
+    <h2>Exemples</h2>
+    <p>
+        <button onclick="exempleCotxes()">Exemple Cotxe</button>
+        <button onclick="programaPaqueteria()">Programa paqueteria (lliura 2 paquets)</button>
+    </p>
+    <h2>Exercicis</h2>
+    <p>
+        <button onclick="empresesAmbDeute()">Exercici 1: empreses amb deute</button>
+        <button onclick="paquetsPendents()">Exercici 2: paquets pendents</button>
+    </p>
 
-● Defineix una variable de tipus taula, buida.
-● Afegeixi el valor “Hola” a la posició 0.
-● Afegeixi el valor “Adeu” a la posició 1.
-● Escrigui a la consola el contingut de la taula   
-</body>//
+    <h2>Sortida</h2>
+    <button onclick="document.getElementById('sortida').textContent = ''">Esborrar</button>
+    <div id="sortida"></div>
 
+    <script>
+        const logOriginal = console.log;
+        console.log = function (...args) {
+            logOriginal(...args);
+            const text = args.map(a => typeof a === "object" ? JSON.stringify(a) : a).join(" ");
+            document.getElementById("sortida").textContent += text + "\n";
+        };
+    </script>
+</body>
 </html>
