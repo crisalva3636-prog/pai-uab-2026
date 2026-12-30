@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ca">
+<head>
+	<meta charset="utf-8">
+	<title>Exercicis de Formularis i Events</title>
+	<link rel="stylesheet" href="ejercicios-formularios.css">
+	<script type="text/javascript" src="ejercicios-formularios.js"></script>
+</head>
+
+<!-- Exercici 6.3 a): el focus ha d'estar al camp del correu electrònic quan es carrega la pàgina -->
+<body onload="posarFocus()">
+
+<h1>Exercicis de Formularis i Events</h1>
+
+<!-- Exercici 6.1: Escriu el codi HTML per a obtenir quatre formularis com els següents (en un sol fitxer html).
+     Fes-los de forma que estiguin inicialitzats per defecte amb els valors que es mostren.
+     El codi dels botons ha de ser: <button type="button" onclick="executarF1()">Enviar formulari</button>
+     (la funció executarF1() haurà de tenir diferents noms per a cada formulari) -->
+
+<h2>Formulari i</h2>
+<form id="formulari1">
+	First name:<br>
+	<input type="text" id="nom" value="Mickey"><br>
+	Last name:<br>
+	<input type="text" id="cognom" value="Mouse"><br>
+	<button type="button" onclick="executarF1()">Enviar formulari i</button>
+</form>
+
+<h2>Formulari ii</h2>
+<form id="formulari2">
+	<input type="radio" name="resposta" value="Sí" checked> Sí<br>
+	<input type="radio" name="resposta" value="No"> No<br>
+	<input type="radio" name="resposta" value="NS/NC"> NS/NC<br>
+	<button type="button" onclick="executarF2()">Enviar formulari ii</button>
+</form>
+
+<h2>Formulari iii</h2>
+<form id="formulari3">
+	<input type="checkbox" name="opcio" value="Sí" checked> Sí<br>
+	<input type="checkbox" name="opcio" value="No"> No<br>
+	<button type="button" onclick="executarF3()">Enviar formulari iii</button>
+</form>
+
+<h2>Formulari iv</h2>
+<form id="formulari4">
+	<select id="llista">
+		<option value="Sí" selected>Sí</option>
+		<option value="No">No</option>
+		<option value="NS/NC">NS/NC</option>
+	</select><br>
+	<button type="button" onclick="executarF4()">Enviar formulari iv</button>
+</form>
+
+<!-- Exercici 6.3 a): Modifica el formulari i del primer exercici de manera que al carregar-se no presenti
+     valors per defecte, tingui un nou camp de text per el correu electrònic i que el focus estigui en aquest
+     tercer element. -->
+<h2>Formulari i modificat (Exercici 6.3)</h2>
+<form id="formulari1b">
+	First name:<br>
+	<input type="text" id="nom2"><br>
+	Last name:<br>
+	<input type="text" id="cognom2"><br>
+	E-mail:<br>
+	<input type="text" id="correu"><br>
+	<button type="button" id="botoEnviar" onclick="executarF1b()">Enviar formulari i</button>
+</form>
+<!-- Exercici 6.3 c): aquí sota es mostra el missatge "Processant la seva petició" -->
+<p id="missatge"></p>
+
+</body>
+</html>

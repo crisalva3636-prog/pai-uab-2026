@@ -1,0 +1,12 @@
+/* Estil dels formularis com a l'enunciat: títol blau i requadre blau */
+h2 {
+	color: blue;
+	font-weight: normal;
+}
+
+form {
+	border: 2px solid darkblue;
+	padding: 15px 20px;
+	width: 220px;
+	margin-bottom: 20px;
+}
